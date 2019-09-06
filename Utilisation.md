@@ -4,7 +4,7 @@ One can import the library easily as follows.
 import float._
 ```
 
-## Instaciation
+## Instantiation
 One as the choice of either instantiating a ```Wire``` or a ```Reg``` similarly to what is possible with built-in Chisel3 data-types.
 ```scala
 val temp = Wire(new Float)
