@@ -18,6 +18,26 @@ val temp = Wire(new FloatingPoint(x, y))
 val result = Reg(new FloatingPoint(x, y))
 ```
 
+## Initialisation
+**Note:** One might want to read ["casting and conversion"](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation#reinterpretation-and-conversion) chapter before.
+
+The initialisation of a float type can be done in numerous ways.
+First, one can simply instantiate a wire or a register and then set each field to the desired values.
+```scala
+val myFloat = Wire(new Float)
+myFloat.sign := input(31)         // or directly a UInt(e.g. 1.U)
+myFloat.exponent := input(30, 23) // or directly a UInt(e.g. 156.U)
+myFloat.mantissa := input(22, 0)  // or directly a UInt(e.g. 2831.U)
+```
+Secondly, one can either reinterpret or cast any unsigned numbers.
+```scala
+val f1 = Wire(new Float)
+f1 := (564.U).toFloat
+
+val f2 = Wire(new Float)
+f2 := ("h40800000".U).asTypeOf(new Float)
+```
+
 ## Reinterpretation and conversion
 The present project makes a difference between _reinterpreting_ and _converting_ a sequence of bits. Typically, we consider that the former keeps the value of each member of the sequence and simply indicates to the elaborator that he must from this point consider the sequence **as** a new type, whereas, the latter denotes that the representation of the data itself is changed and thus the state of each bit of the sequence. For instance, applying a complement to 2 on a unsigned integer (active modification of the representation) is a conversion whereas taking the same unsigned integer and consider it as a signed integer is a reinterpretation of the data.
 
