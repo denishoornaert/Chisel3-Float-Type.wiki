@@ -1,0 +1,8 @@
+1. [Home]()
+2. [Utilisation](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation)
+    1. [Import](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation#import)
+    2. [Instantiation](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation#instaciation)
+    3. [Casting and conversion](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation#reinterpretation-and-conversion)
+    4. [Built-in operators](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation#built-in-operators)
+3. [Example of utilisation](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Example-of-utilisation#example-of-utilisation)
+4. [Precision issue!](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Precision-issue!#precision-issue)
