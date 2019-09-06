@@ -1,4 +1,4 @@
-1. [Home]()
+1. [Home](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Home)
 2. [Utilisation](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation)
     1. [Import](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation#import)
     2. [Instantiation](https://github.com/denishoornaert/Chisel3-Float-Type/wiki/Utilisation#instaciation)
