@@ -9,4 +9,4 @@ More accurately, the rounding error occurs whenever the mantissa overflows. Acco
 ```
 The answer is ```0x3c551cc0```. However, ```0x3c551cbf``` is found. Luckily, in ```C``` it will still be printed ```0.013007```.
 
-The current precision issue will only be fix provided that the rounding logic can be understand and emulated. Fortunately, this issue has minor consequences as it only impacts the value of the LSB, meaning that rounding errors are small.
+The current precision issue will only be fix provided that the rounding logic can be understood and emulated. Fortunately, this issue has minor consequences as it only impacts the value of the LSBs, meaning that rounding errors are small.
